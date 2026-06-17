@@ -1,0 +1,6 @@
+{
+  "name": "Performance Industrias",
+  "description": "Aplicación web moderna y responsiva para la gestión de inventario, despacho de solicitudes y consulta de historial de consumo de flota para talleres mecánicos, integrada con Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
